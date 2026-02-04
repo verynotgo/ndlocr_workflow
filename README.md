@@ -22,7 +22,7 @@ OCR workflow for modern Japanese printed materials using the National Diet Libra
 ### 1. Clone this repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ndlocr_workflow.git
+git clone https://github.com/verynotgo/ndlocr_workflow.git
 cd ndlocr_workflow
 ```
 
